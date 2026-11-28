@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://frisvenantenor9-cmd.github.io/Htve/sitemap.xml

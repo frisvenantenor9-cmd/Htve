@@ -1,0 +1,1 @@
+Extrae este ZIP. En GitHub abre el repositorio Htve > Subir archivos. Sube index.html, robots.txt y sitemap.xml a la raiz. Si pregunta reemplazar index.html, confirma. Luego pulsa Confirmar cambios. La pagina conserva su URL actual. Sustituye los datos de contacto por los oficiales antes de difundir ampliamente.
